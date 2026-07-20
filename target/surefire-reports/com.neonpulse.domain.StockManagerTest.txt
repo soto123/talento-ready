@@ -1,4 +1,16 @@
 -------------------------------------------------------------------------------
 Test set: Gestor de Inventario (StockManager)
 -------------------------------------------------------------------------------
-Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.005 s -- in Gestor de Inventario (StockManager)
+Tests run: 1, Failures: 0, Errors: 1, Skipped: 0, Time elapsed: 0.004 s <<< FAILURE! -- in Gestor de Inventario (StockManager)
+com.neonpulse.domain.StockManagerTest.shouldThrowOutOfStockExceptionWhenInventoryIsInsufficient -- Time elapsed: 0.002 s <<< ERROR!
+java.lang.Error: 
+Unresolved compilation problem: 
+	The declared package "com.tr2026.domain" does not match the expected package "com.neonpulse.domain"
+
+	at com.neonpulse.domain.StockManagerTest.<init>(StockManagerTest.java:1)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+	at java.base/java.util.Optional.orElseGet(Optional.java:368)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1612)
+
