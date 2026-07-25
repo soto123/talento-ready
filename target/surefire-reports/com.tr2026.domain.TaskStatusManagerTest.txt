@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: Gestor de status tareas (TaskStatusManager)
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.088 s -- in Gestor de status tareas (TaskStatusManager)

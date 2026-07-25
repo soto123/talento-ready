@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="es"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>TaskStatusManager.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">tr2026</a> &gt; <a href="index.source.html" class="el_package">com.tr2026.domain</a> &gt; <span class="el_source">TaskStatusManager.java</span></div><h1>TaskStatusManager.java</h1><pre class="source lang-java linenums">package com.tr2026.domain;
+
+import com.tr2026.domain.exception.InvalidStatusException;
+import com.tr2026.domain.EmailNotifier;
+
+public class TaskStatusManager {
+
+    private final EmailNotifier emailNotifier;
+
+<span class="fc" id="L10">    public TaskStatusManager(EmailNotifier emailNotifier) {</span>
+<span class="fc" id="L11">        this.emailNotifier = emailNotifier;</span>
+<span class="fc" id="L12">    }</span>
+    public void processAccomplished( String email, String content){
+<span class="nc" id="L14">        emailNotifier.sendEmail(email, content);</span>
+<span class="nc" id="L15">    }</span>
+
+    
+
+    public void checkStatus(int status){
+<span class="pc bpc" id="L20" title="3 of 4 branches missed.">        switch(status){</span>
+            case 0:
+                //return &quot;incomplete&quot;;
+<span class="nc" id="L23">                break;</span>
+            case 1:
+                //return &quot;complete&quot;;
+<span class="nc" id="L26">                break;</span>
+            case 2:
+                //return &quot;cancel&quot;;
+<span class="nc" id="L29">                break;</span>
+            default:
+<span class="fc" id="L31">                throw new InvalidStatusException(&quot;status cancel&quot;);</span>
+        }
+<span class="nc" id="L33">    }</span>
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.11.202310140853</span></div></body></html>

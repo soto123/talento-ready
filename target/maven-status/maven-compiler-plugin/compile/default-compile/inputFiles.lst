@@ -1,9 +1,6 @@
-C:\Users\borja\Desktop\talento ready 2\src\main\java\com\tr2026\domain\exception\InvalidQuantityException.java
-C:\Users\borja\Desktop\talento ready 2\src\main\java\com\tr2026\domain\exception\OutOfStockException.java
-C:\Users\borja\Desktop\talento ready 2\src\main\java\com\tr2026\domain\MessageNotifier.java
-C:\Users\borja\Desktop\talento ready 2\src\main\java\com\tr2026\domain\PaymentService.java
-C:\Users\borja\Desktop\talento ready 2\src\main\java\com\tr2026\domain\PurchaseService.java
-C:\Users\borja\Desktop\talento ready 2\src\main\java\com\tr2026\domain\PurchaseValidator.java
-C:\Users\borja\Desktop\talento ready 2\src\main\java\com\tr2026\domain\ShoppingCart.java
-C:\Users\borja\Desktop\talento ready 2\src\main\java\com\tr2026\domain\SmsNotifier.java
-C:\Users\borja\Desktop\talento ready 2\src\main\java\com\tr2026\domain\StockManager.java
+C:\Users\borja\Desktop\talento ready 2\src\main\java\com\tr2026\domain\AccomplishedService.java
+C:\Users\borja\Desktop\talento ready 2\src\main\java\com\tr2026\domain\AccomplishTaskService.java
+C:\Users\borja\Desktop\talento ready 2\src\main\java\com\tr2026\domain\EmailNotifier.java
+C:\Users\borja\Desktop\talento ready 2\src\main\java\com\tr2026\domain\exception\InvalidStatusException.java
+C:\Users\borja\Desktop\talento ready 2\src\main\java\com\tr2026\domain\Task.java
+C:\Users\borja\Desktop\talento ready 2\src\main\java\com\tr2026\domain\TaskStatusManager.java
